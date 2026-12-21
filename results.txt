@@ -1,0 +1,12 @@
+Train: 1280, Test: 517, seed: 42
+PyTorch: 2.9.1+cpu
+Method     Max weight diff   Updates       Correct    Accuracy
+A           0.00000000e+00       200       457/517      88.39%
+B           1.15216449e-02       800       493/517      95.36%
+C           7.45058060e-09       200       457/517      88.39%
+
+Extra: batch=4, accumulation=8
+Prediction: loss / 8, one update, nearly zero difference.
+A updates: 1
+Extra updates: 1
+Max weight difference vs A: 7.45058060e-09
